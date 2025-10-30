@@ -7,7 +7,6 @@ import SiteFooter from '@/components/SiteFooter.vue';
 </script>
 
 <template>
-  <h1>Hello World</h1>
   <div class="page">
     <Hero />
     <main class="main">
